@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.agents/
+.coverage
+.titan_state/
+.titan_state*
+.reports/
